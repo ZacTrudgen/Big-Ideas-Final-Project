@@ -5,10 +5,13 @@ Big Ideas In Computing &amp; Information Final Project - Dec 4
 Edmund Hillary’s vision
 
 *Group Members:*
-Daniel Chen		-	sic210@pitt.edu
-Carter Cross		-	cmc479@pitt.edu 
-Nathan Shingle	-	ngs63@pitt.edu 
-Zachary Trudgen	-	zat60@pitt.edu
+  Daniel Chen  -  sic210@pitt.edu
+
+  Carter Cross  -  cmc479@pitt.edu 
+
+  Nathan Shingle  -  ngs63@pitt.edu 
+
+  Zachary Trudgen  -  zat60@pitt.edu
 
 *Datasets:*
 Playgrounds: The playgrounds dataset includes the location of every public playground in Pittsburgh. The location is given in latitude and longitude, but more importantly, the neighborhood of each playground is also included. The data includes the name of the playground, what park the playground is in, who has the maintenance responsibility for the playset, what street the playground is on, and the police and fire zones the park is in. The information in this dataset allows our group to estimate how many calories can be burned in a given neighborhood from climbing playsets. 
