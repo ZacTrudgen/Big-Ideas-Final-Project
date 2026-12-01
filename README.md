@@ -22,6 +22,7 @@ Playgrounds: The playgrounds dataset includes the location of every public playg
 Trees: The tree dataset includes the location of many of the trees in the Pittsburgh area. The latitude and longitude of the trees are given, but more importantly, for our research the tree’s neighborhood is in the dataset. Every tree's height and width are also given. The dataset includes many other stats such as the trees’ common and scientific names, growth space, what type of land the tree is on (industrial or residential), etc. The data in this set allows our group to estimate how many calories can be burned in a given neighborhood from climbing different trees with different heights.
 
 Condemned Properties: The condemned properties dataset includes the street address, zip code, and neighborhood of these unfit/unsafe properties. More information includes who owns these properties and whether they have passed safety inspections. The data from this set can be used to find the number of climbable buildings in a neighborhood. We can then estimate how many calories can be burned climbing all the buildings in a specific region. 
+
 Steps: The steps dataset contains the locations of the public staircases in Pittsburgh in latitude and longitude as well as the neighborhood they are in. The name of the street the steps are on is also given. Step material and number of steps are also given. The number of steps column helps determine how many calories can be burned in any given neighborhood by climbing the steps in that neighborhood.
 
 **One Sentence Overview:**
