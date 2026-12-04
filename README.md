@@ -5,6 +5,10 @@ Big Ideas In Computing &amp; Information Final Project - Dec 4
 
 Edmund Hillary’s vision
 
+**Canvas Group Number:**
+
+Group 1
+
 **Group Members:**
 
   Daniel Chen  -  sic210@pitt.edu
